@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.class
+venv/
+env/
+.env
+.vscode/
+.idea/
